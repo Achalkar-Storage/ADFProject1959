@@ -1,0 +1,21 @@
+{
+	"name": "child_copy",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-JQQ9I6F",
+			"database": "RetailDW_Dev",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "Windows",
+			"userName": "DESKTOP-JQQ9I6F\\DELL",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJkMzkyMGFiNi1hOGE5LTQzMDAtOTRmOC1lNjMxMjljMDRkMzciLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Selhostedntegrationruntime",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

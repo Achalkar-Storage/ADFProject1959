@@ -1,0 +1,15 @@
+{
+	"name": "AZAchalFactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2872165c-b321-4b4f-a46a-353b50a19dac",
+		"tenantId": "9c440eb5-6394-42ec-b089-d153d07d9741"
+	}
+}

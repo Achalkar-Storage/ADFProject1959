@@ -1,0 +1,21 @@
+{
+	"name": "SqlServer2_LSservice last",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-JQQ9I6F",
+			"database": "RetailDW_Dev",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "Windows",
+			"userName": "DESKTOP-JQQ9I6F\\DELL",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIwZWFiOWY2Yi1mMGI5LTQwMzUtYWRhZi1kY2EyODEwMTY4NDYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Selhostedntegrationruntime",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

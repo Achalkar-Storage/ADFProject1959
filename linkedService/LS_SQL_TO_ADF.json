@@ -1,0 +1,21 @@
+{
+	"name": "LS_SQL_TO_ADF",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-JQQ9I6F",
+			"database": "RetailDW_Dev",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "Windows",
+			"userName": "DESKTOP-JQQ9I6F\\DELL",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJhYWIwMDBhMy0zYjA4LTRmYzAtODk0Ny04MGIxZmFmNThlYzkiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Selhostedntegrationruntime",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

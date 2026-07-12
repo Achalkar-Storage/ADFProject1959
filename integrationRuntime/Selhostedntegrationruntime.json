@@ -1,0 +1,7 @@
+{
+	"name": "Selhostedntegrationruntime",
+	"properties": {
+		"type": "SelfHosted",
+		"description": "This is used for SQL Table move"
+	}
+}
